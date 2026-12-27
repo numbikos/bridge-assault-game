@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+*.log
+tools/src-models/
+telemetry-server/node_modules/
